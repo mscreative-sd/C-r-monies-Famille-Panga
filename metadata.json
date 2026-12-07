@@ -1,0 +1,6 @@
+{
+  "name": "Programme des Cérémonies — Famille Panga",
+  "description": "Programme officiel des cérémonies de mariage de Ndeye Fatou Panga, Hachim Panga et Lamine Panga — du 17 au 21 décembre 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
