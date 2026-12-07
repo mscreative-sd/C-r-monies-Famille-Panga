@@ -1,3 +1,6 @@
+import luxuryRingsIvorySilkImg from '../assets/images/luxury_rings_ivory_silk_1796631595736.jpg';
+import floralGoldOrnamentCrestImg from '../assets/images/floral_gold_ornament_crest_1796631596157.jpg';
+
 export interface CeremonyEvent {
   id: string;
   time: string;
@@ -187,14 +190,14 @@ export const CEREMONY_DAYS: CeremonyDay[] = [
 export const INITIAL_GALLERY_ITEMS: GalleryPhoto[] = [
   {
     id: 'still-rings',
-    src: '/src/assets/images/luxury_rings_ivory_silk_1796631595736.jpg',
+    src: luxuryRingsIvorySilkImg,
     title: 'Alliances & Soie Ivoire',
     caption: 'Symbole d’union — Programme des Cérémonies du 17 au 21 décembre 2026',
     category: 'stationery',
   },
   {
     id: 'still-crest',
-    src: '/src/assets/images/floral_gold_ornament_crest_1796631596157.jpg',
+    src: floralGoldOrnamentCrestImg,
     title: 'Papeterie & Ornements Dorés',
     caption: 'Célébration des unions de Ndeye Fatou, Hachim et Lamine Panga',
     category: 'stationery',

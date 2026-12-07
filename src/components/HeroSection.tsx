@@ -9,6 +9,7 @@ import {
   WaxSealCrest,
 } from './OrnamentalMotifs';
 import {HONORED_MARIES, WEDDING_META} from '../data/ceremonies';
+import luxuryRingsIvorySilkImg from '../assets/images/luxury_rings_ivory_silk_1796631595736.jpg';
 
 interface HeroSectionProps {
   heroCouplePhoto: string | null;
@@ -205,7 +206,7 @@ export function HeroSection({
                   ) : (
                     <div className="relative flex h-full w-full flex-col justify-between">
                       <img
-                        src="/src/assets/images/luxury_rings_ivory_silk_1796631595736.jpg"
+                        src={luxuryRingsIvorySilkImg}
                         alt="Alliances dorées sur soie ivoire et roses blanches"
                         referrerPolicy="no-referrer"
                         className="h-[58%] w-full object-cover"
